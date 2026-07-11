@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Barowise — 48-Hour Barometric Pressure Forecast for iPhone</title>
+<meta name="description" content="Barowise forecasts barometric pressure — 48 hours free, 7 days with Pro. One clean screen: where pressure is now, where it's heading, and when a noticeable drop is coming." />
+<link rel="canonical" href="https://barowise.com/" />
+<link rel="icon" href="img/icon-512.png" />
+<meta property="og:title" content="Barowise — 48-Hour Barometric Pressure Forecast" />
+<meta property="og:description" content="One clean screen: where pressure is now, where it's heading, and when a noticeable drop is coming. No diary, no account." />
+<meta property="og:image" content="https://barowise.com/img/og-image.png" />
+<meta property="og:url" content="https://barowise.com/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="robots" content="index,follow" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Barowise",
+      "operatingSystem": "iOS",
+      "applicationCategory": "Weather",
+      "description": "Barowise forecasts barometric pressure — the next 48 hours free, 7 days with Pro. It shows where pressure is now, where it's heading, and when a noticeable drop is coming.",
+      "offers": [
+        { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free — 48-hour pressure outlook for your location" },
+        { "@type": "Offer", "price": "24.99", "priceCurrency": "USD", "description": "Barowise Pro annual — 7-day outlook, multiple locations, evening-before alerts, widget. 1 month free trial." },
+        { "@type": "Offer", "price": "3.99", "priceCurrency": "USD", "description": "Barowise Pro monthly" }
+      ],
+      "author": { "@type": "Person", "name": "Thomas Hornig" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Barowise do?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Barowise forecasts barometric pressure for your location — the next 48 hours free, or 7 days with Pro — and tells you in plain words whether pressure is steady or a noticeable drop is coming. With Pro, it can send an alert the evening before a strong drop." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does barometric pressure affect how people feel?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Falling pressure is one of the most commonly reported weather triggers. Some people track pressure changes alongside migraine, headache, or joint discomfort — responses vary widely, many people feel nothing at all, and the science is genuinely mixed. Barowise shows the weather fact; it does not predict symptoms or diagnose anything." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Barowise a medical app?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Barowise is weather information only — not a medical device and not a substitute for professional care. Every reading is purely meteorological. Never delay medical care because of an app." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--field:#101724;--field2:#182335;--card:#1A2536;--line:#2A3A4E;--accent:#4FC3B0;--brass:#C9A24B;--text:#EDF0F5;--muted:#8B93A6}
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,var(--field),var(--field2));color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,sans-serif;line-height:1.6;
+    -webkit-font-smoothing:antialiased;min-height:100vh}
+  a{color:var(--accent)}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px}
+
+  header{padding:28px 0 0}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:40px;height:40px;border-radius:10px;display:block}
+  .brand span{font-weight:700;font-size:20px;letter-spacing:.02em}
+  .brand span sup{font-size:10px;color:var(--muted)}
+
+  .hero{padding:56px 0 40px;text-align:center}
+  .hero h1{font-size:clamp(30px,6vw,50px);line-height:1.12;margin:0 0 16px;font-weight:800}
+  .hero h1 em{color:var(--accent);font-style:normal}
+  .hero p{font-size:18px;color:var(--muted);max-width:54ch;margin:0 auto 28px}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);
+    border-radius:999px;padding:10px 20px;font-size:14px;color:var(--muted);font-weight:600}
+  .badge b{color:var(--accent)}
+
+  .shots{display:flex;gap:16px;overflow-x:auto;padding:12px 0 44px;scroll-snap-type:x proximity;justify-content:center}
+  .shots img{height:380px;border-radius:20px;border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.35);
+    scroll-snap-align:center;flex:0 0 auto}
+
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  h2{font-size:24px;margin:0 0 18px;font-weight:700}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:680px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .step .n{color:var(--accent);font-size:13px;font-weight:800;margin-bottom:8px;letter-spacing:.08em}
+  .step p{margin:0;color:var(--muted);font-size:15px}
+
+  .honest{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+  .honest p{margin:0 0 12px;color:var(--muted)}
+  .honest p:last-child{margin:0}
+  .honest strong{color:var(--text)}
+
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media(max-width:680px){.plans{grid-template-columns:1fr}}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;position:relative}
+  .plan.pro{border-color:var(--accent)}
+  .plan .chip{position:absolute;top:-11px;left:16px;background:var(--accent);color:#0C1420;font-size:11px;
+    font-weight:800;padding:3px 10px;border-radius:999px;letter-spacing:.06em}
+  .plan h3{margin:0 0 4px;font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  .plan .amt{font-size:34px;font-weight:800}
+  .plan .amt small{font-size:15px;color:var(--muted);font-weight:600}
+  .plan ul{margin:14px 0 0;padding:0 0 0 20px;color:var(--muted);font-size:15px}
+  .plan li{margin:6px 0}
+  .plan .trial{color:var(--accent);font-size:13px;font-weight:600;margin-top:4px}
+
+  .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+  .faq summary{cursor:pointer;font-weight:600}
+  .faq p{color:var(--muted);margin:12px 0 0}
+
+  footer{padding:44px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  footer .disc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:22px;font-size:13px}
+  .btn{display:inline-block;background:var(--accent);color:#0C1420;font-weight:700;padding:13px 28px;border-radius:12px;text-decoration:none;font-size:16px}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="brand"><img src="img/icon-512.png" alt="Barowise app icon — gauge with falling needle"><span>Barowise<sup>™</sup></span></div>
+</header>
+
+<div class="hero wrap">
+  <h1>Know when the pressure<br>is about to <em>drop</em>.</h1>
+  <p>Barowise forecasts barometric pressure — the next 48 hours free, 7 days with Pro. One clean screen: where pressure is now, where it's heading, and when a noticeable drop is coming. No diary to fill in, no account to create.</p>
+  <span class="badge">For iPhone · <b>Coming soon to the App Store</b></span>
+</div>
+
+<div class="shots wrap">
+  <img src="img/shot-steady.png" alt="Barowise main screen: Steady pressure verdict, current reading in hPa, 48-hour chart">
+  <img src="img/shot-settings.png" alt="Barowise settings: alerts, sensitivity, units, full disclaimer">
+</div>
+
+<section class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1 · LOOK</div><p>Open the app. One screen shows the current sea-level pressure and a plain verdict: Steady, Noticeable drop, or Strong drop.</p></div>
+    <div class="step"><div class="n">2 · PLAN</div><p>The chart shows exactly when a drop window arrives, in your local time. Some people plan lighter days around drops like this.</p></div>
+    <div class="step"><div class="n">3 · KNOW FIRST</div><p>With Pro, Barowise sends a notification the evening before a strong drop — so tomorrow's weather isn't a surprise.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>The honest part</h2>
+  <div class="honest">
+    <p>Falling pressure is one of the most commonly reported weather triggers. Some people track pressure changes alongside migraine, headache, or joint discomfort — <strong>responses vary widely, and many people feel nothing at all.</strong> The science is genuinely mixed, and Barowise doesn't pretend otherwise.</p>
+    <p>It shows you the weather fact. Whether pressure affects you is something only you can find out.</p>
+    <p>The idea came from years of playing saxophone in the Paris Metro. Some mornings a whole train car seemed to share one mood, car after car — and I wondered if the weather had something to do with it. I still don't know. This app is that question, made useful.</p>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Pricing</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Free</h3>
+      <div class="amt">$0</div>
+      <ul>
+        <li>48-hour pressure outlook for your location</li>
+        <li>Plain words — Steady, Noticeable drop, Strong drop</li>
+        <li>Sensitivity setting</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <span class="chip">BEST VALUE</span>
+      <h3>Barowise Pro</h3>
+      <div class="amt">$24.99<small>/year</small></div>
+      <div class="trial">1 month free, then $2.08/mo billed yearly · or $3.99/month</div>
+      <ul>
+        <li>7-day pressure outlook</li>
+        <li>Multiple saved locations</li>
+        <li>Evening-before alert when a strong drop is coming</li>
+        <li>Home-screen widget</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap faq">
+  <h2>Questions</h2>
+  <details>
+    <summary>Does barometric pressure affect how people feel?</summary>
+    <p>Some people report it does — falling pressure is one of the most commonly reported weather triggers for migraines, headaches, and joint discomfort. But responses vary widely, many people feel nothing, and some studies find no consistent link at all. Barowise shows the weather fact and leaves the conclusion to you.</p>
+  </details>
+  <details>
+    <summary>Is Barowise a medical app?</summary>
+    <p>No. Barowise is weather information only — not a medical device and not a substitute for professional care. It never predicts symptoms and never diagnoses anything. A calm reading doesn't mean you'll feel fine. Never delay medical care because of an app.</p>
+  </details>
+  <details>
+    <summary>Where does the data come from?</summary>
+    <p>Weather data comes from Apple Weather. There are no ads, no account, and your data isn't sold.</p>
+  </details>
+</section>
+
+<section class="wrap" id="support">
+  <h2>Support</h2>
+  <p style="color:var(--muted)">Questions, problems, or a feature you wish existed? Email and a human answers.</p>
+  <a class="btn" href="mailto:tomhornig@gmail.com?subject=Barowise%20support">Email support</a>
+</section>
+
+<footer class="wrap">
+  <div class="disc"><strong>Barowise is weather information only — not a medical device and not a substitute for professional care.</strong> It does not diagnose, treat, prevent, or predict any medical condition. Forecasts can be wrong in both directions. Never delay medical care because of an app.</div>
+  <p>© 2026 Thomas Hornig · <a href="privacy.html">Privacy policy</a> · Weather data from Apple Weather</p>
+</footer>
+
+</body>
+</html>

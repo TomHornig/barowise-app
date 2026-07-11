@@ -1,0 +1,22 @@
+# Barowise
+
+Barowise is an iOS app that forecasts barometric pressure — the next 48 hours
+free, 7 days with the Pro subscription. It shows, on one screen, where sea-level
+pressure is now, where it's heading, and when a noticeable drop is coming, using
+plain words (Steady / Noticeable drop / Strong drop) rather than scores.
+
+Falling pressure is one of the most commonly reported weather triggers; some
+people track pressure changes alongside migraine, headache, or joint discomfort.
+Responses vary widely, many people feel nothing, and the science is mixed —
+Barowise shows the weather fact and never predicts symptoms or diagnoses
+anything. It is weather information only, not a medical device.
+
+Pricing: free tier (48-hour outlook, current location). Barowise Pro: $24.99/year
+(1 month free trial) or $3.99/month — 7-day outlook, multiple saved locations,
+evening-before pressure-drop alerts, home-screen widget.
+
+Data: Apple Weather. No accounts, no ads, no analytics, no data sold.
+
+- Home: https://barowise.com/
+- Privacy: https://barowise.com/privacy.html
+- Support: tomhornig@gmail.com
