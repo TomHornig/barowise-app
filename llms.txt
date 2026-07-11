@@ -12,10 +12,10 @@ Barowise shows the weather fact and never predicts symptoms or diagnoses
 anything. It is weather information only, not a medical device.
 
 Pricing: free tier (48-hour outlook, current location). Barowise Pro: $24.99/year
-(1 month free trial) or $3.99/month — 7-day outlook, multiple saved locations,
-evening-before pressure-drop alerts, home-screen widget.
+(1 month free trial on the annual plan) or $3.99/month — 7-day outlook, multiple saved locations,
+evening-before pressure-drop alerts.
 
-Data: Apple Weather. No accounts, no ads, no analytics, no data sold.
+Data: Apple Weather and Open-Meteo. No accounts, no ads, no analytics, no data sold.
 
 - Home: https://barowise.com/
 - Privacy: https://barowise.com/privacy.html
