@@ -18,5 +18,6 @@ evening-before pressure-drop alerts.
 Data: Apple Weather and Open-Meteo. No accounts, no ads, no analytics, no data sold.
 
 - Home: https://barowise.com/
+- App Store: https://apps.apple.com/app/id6789844368
 - Privacy: https://barowise.com/privacy.html
 - Support: tomhornig@gmail.com
